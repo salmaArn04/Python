@@ -2,8 +2,6 @@
 
 import sys
 
-
-
 if len(sys.argv) == 2:
     text = input("What was the parameter? ")
     if text == sys.argv[1]:
